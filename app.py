@@ -62,10 +62,6 @@ def get_groq_client():
 
     return Groq(api_key=api_key)
 
-
-MODEL_NAME = "llama-3.3-70b-versatile"
-
-
 # ==========================================
 # 3. AI RESPONSE FUNCTION
 # ==========================================
