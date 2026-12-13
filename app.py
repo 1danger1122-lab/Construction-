@@ -36,9 +36,6 @@ div[data-testid="stMetric"] {
 }
 </style>
 """, unsafe_allow_html=True)
-
-model="openai/gpt-oss-120b"
-
 # ==========================================
 # 2. GROQ API CONFIGURATION
 # ==========================================
@@ -62,7 +59,8 @@ def get_groq_client():
         )
 
     return Groq(api_key=api_key)
-
+model="openai/gpt-oss-20b",
+)
 # ==========================================
 # 3. AI RESPONSE FUNCTION
 # ==========================================
