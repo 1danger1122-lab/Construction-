@@ -37,7 +37,7 @@ div[data-testid="stMetric"] {
 </style>
 """, unsafe_allow_html=True)
 
-model_("openai/gpt-oss-120b");
+model="openai/gpt-oss-20b"
 # ==========================================
 # 2. GROQ API CONFIGURATION
 # ==========================================
