@@ -60,7 +60,7 @@ def get_groq_client():
 
     return Groq(api_key=api_key)
     
-MODEL_NAME = "openai/gpt-oss-120b"
+model_name = "openai/gpt-oss-120b"
 
 # ==========================================
 # 3. AI RESPONSE FUNCTION
@@ -68,7 +68,7 @@ MODEL_NAME = "openai/gpt-oss-120b"
 
 def ask_groq(prompt, context="", temperature=0.5):
     """
-    Send a prompt to Groq.
+    Send a promoq.
     Includes basic error handling and retry support.
     """
 
