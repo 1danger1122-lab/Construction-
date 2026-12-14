@@ -59,7 +59,9 @@ def get_groq_client():
         )
 
     return Groq(api_key=api_key)
-model="openai/gpt-oss-20b"
+    
+MODEL_NAME = "openai/gpt-oss-120b"
+
 # ==========================================
 # 3. AI RESPONSE FUNCTION
 # ==========================================
